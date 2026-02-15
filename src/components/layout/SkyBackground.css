@@ -1,0 +1,107 @@
+.sky-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: -1;
+  transition: background 1s ease;
+}
+
+/* Stars */
+.stars {
+  position: absolute;
+  inset: 0;
+  transition: opacity 1s ease;
+}
+
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  animation: twinkle 3s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+/* Clouds */
+.clouds {
+  position: absolute;
+  inset: 0;
+  transition: opacity 1s ease;
+  pointer-events: none;
+}
+
+.cloud-layer {
+  position: absolute;
+  inset: 0;
+  animation: cloudFloat 60s linear infinite;
+}
+
+.cloud-layer-back {
+  animation-duration: 90s;
+  opacity: 0.4;
+}
+
+.cloud-layer-middle {
+  animation-duration: 60s;
+  opacity: 0.6;
+}
+
+.cloud-layer-front {
+  animation-duration: 40s;
+  opacity: 0.8;
+}
+
+@keyframes cloudFloat {
+  0% {
+    transform: translateX(-5%);
+  }
+  100% {
+    transform: translateX(5%);
+  }
+}
+
+.cloud {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  filter: blur(20px);
+}
+
+.cloud-large {
+  width: 200px;
+  height: 80px;
+}
+
+.cloud-medium {
+  width: 150px;
+  height: 60px;
+}
+
+.cloud-small {
+  width: 100px;
+  height: 40px;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .cloud-layer {
+    animation: none;
+  }
+
+  .star {
+    animation: none;
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "title": "Nextor - Your next markdown editor",
+    "description": "A modern Markdown editor built with Tauri v2, featuring WeChat export, real-time preview, math formulas, Mermaid diagrams, and syntax highlighting.",
+    "keywords": "Markdown editor, Tauri, WeChat export, real-time preview, syntax highlighting"
+  },
+  "nav": {
+    "github": "GitHub"
+  },
+  "hero": {
+    "title1": "Your ",
+    "title2": "Markdown edi",
+    "title3": "tor",
+    "titleHighlight": "nex",
+    "titleHighlight2": "tor",
+    "subtitle1": "A modern Markdown editor with WeChat export,",
+    "subtitle2": "real-time preview, math formulas, Mermaid diagrams, and code highlighting.",
+    "subtitle3": "Make writing a pleasure.",
+    "selectPlatform": "Select your platform",
+    "trust": {
+      "opensource": "Open Source & Free",
+      "privacy": "Privacy & Security",
+      "lightweight": "Lightweight & Fast"
+    }
+  },
+  "features": {
+    "themesTitle": "Light & Dark",
+    "themesSubtitle": "Switch Freely",
+    "themesDesc": "Carefully designed light and dark themes for comfortable writing",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode",
+    "wechatTitle": "WeChat Official",
+    "wechatSubtitle": "One-Click Export",
+    "wechatDesc": "7 beautiful themes, perfectly styled, ready to publish with one copy",
+    "moreTitle": "More Features",
+    "moreSubtitle": "To Explore",
+    "items": {
+      "themes": {
+        "title": "7 Export Themes",
+        "description": "7 beautiful themes for WeChat Official Account articles, one-click export ready to publish."
+      },
+      "highlight": {
+        "title": "Code Highlighting",
+        "description": "Syntax highlighting for over 100 programming languages, making code display professional and beautiful."
+      },
+      "math": {
+        "title": "Math Formulas",
+        "description": "Full support for KaTeX math formula rendering, from simple equations to complex formulas."
+      },
+      "mermaid": {
+        "title": "Mermaid Diagrams",
+        "description": "Write Mermaid code directly in Markdown, auto-generate flowcharts, sequence diagrams, and more."
+      },
+      "darkmode": {
+        "title": "Dark Mode",
+        "description": "Beautiful dark theme built-in, protects eyes and makes night writing comfortable."
+      },
+      "findreplace": {
+        "title": "Find & Replace",
+        "description": "Powerful find and replace with regex support, making document editing more efficient."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Your next markdown editor",
+    "copyright": "© 2026 OreChou. All rights reserved. Made with ❤️ for writers everywhere."
+  },
+  "common": {
+    "comingSoon": "Coming Soon",
+    "macos": "macOS",
+    "windows": "Windows",
+    "linux": "Linux",
+    "appstore": "App Store"
+  }
+}

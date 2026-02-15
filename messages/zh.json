@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "title": "Nextor - 你的下一款 Markdown 编辑器",
+    "description": "一款基于 Tauri v2 构建的现代化 Markdown 编辑器，支持微信公众号一键导出、实时预览、数学公式、Mermaid 图表和语法高亮。",
+    "keywords": "Markdown 编辑器, Tauri, 微信公众号导出, 实时预览, 语法高亮"
+  },
+  "nav": {
+    "github": "GitHub"
+  },
+  "hero": {
+    "title1": "Your ",
+    "title2": "Markdown edi",
+    "title3": "tor",
+    "titleHighlight": "nex",
+    "titleHighlight2": "tor",
+    "subtitle1": "一款现代化的 Markdown 编辑器，支持微信公众号一键导出、",
+    "subtitle2": "实时预览、数学公式、Mermaid 图表和代码高亮。",
+    "subtitle3": "让写作成为一种享受。",
+    "selectPlatform": "选择你的平台",
+    "trust": {
+      "opensource": "开源免费",
+      "privacy": "隐私安全",
+      "lightweight": "轻量快速"
+    }
+  },
+  "features": {
+    "themesTitle": "深浅自如",
+    "themesSubtitle": "随心切换",
+    "themesDesc": "精心设计的浅色与深色主题，护眼更舒适",
+    "lightMode": "浅色模式",
+    "darkMode": "深色模式",
+    "wechatTitle": "微信公众号",
+    "wechatSubtitle": "一键导出",
+    "wechatDesc": "7 种精美主题，样式完美适配，直接复制即可发布",
+    "moreTitle": "更多功能",
+    "moreSubtitle": "等你探索",
+    "items": {
+      "themes": {
+        "title": "7种导出主题",
+        "description": "为微信公众号文章提供7种精美主题样式，一键导出即可直接发布。"
+      },
+      "highlight": {
+        "title": "代码高亮",
+        "description": "支持超过 100 种编程语言的语法高亮，让代码展示更加专业美观。"
+      },
+      "math": {
+        "title": "数学公式",
+        "description": "完整支持 KaTeX 数学公式渲染，无论是简单公式还是复杂方程都能完美呈现。"
+      },
+      "mermaid": {
+        "title": "Mermaid 图表",
+        "description": "直接在 Markdown 中编写 Mermaid 代码，自动生成流程图、时序图等多种图表。"
+      },
+      "darkmode": {
+        "title": "深色模式",
+        "description": "内置精美的深色主题，保护视力，让夜间写作更加舒适。"
+      },
+      "findreplace": {
+        "title": "查找替换",
+        "description": "强大的查找替换功能，支持正则表达式，让文档编辑更加高效。"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "你的下一款 Markdown 编辑器",
+    "copyright": "© 2026 OreChou. 保留所有权利。用 ❤️ 为各地的作者打造。"
+  },
+  "common": {
+    "comingSoon": "即将推出",
+    "macos": "macOS",
+    "windows": "Windows",
+    "linux": "Linux",
+    "appstore": "App Store"
+  }
+}
